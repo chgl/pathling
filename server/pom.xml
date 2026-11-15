@@ -39,10 +39,10 @@
     <pathling.version>9.9.0</pathling.version>
     <pathling.hapiFhirVersion>8.10.0</pathling.hapiFhirVersion>
     <pathling.springBootVersion>3.5.16</pathling.springBootVersion>
-    <pathling.sparkVersion>4.1.1</pathling.sparkVersion>
-    <pathling.hadoopVersion>3.4.2</pathling.hadoopVersion>
+    <pathling.sparkVersion>4.2.0</pathling.sparkVersion>
+    <pathling.hadoopVersion>3.5.0</pathling.hadoopVersion>
     <pathling.scalaVersion>2.13</pathling.scalaVersion>
-    <pathling.deltaVersion>4.1.0</pathling.deltaVersion>
+    <pathling.deltaVersion>4.4.1</pathling.deltaVersion>
     <pathling.nettyVersion>4.2.20.Final</pathling.nettyVersion>
     <pathling.httpClient5Version>5.6.4</pathling.httpClient5Version>
     <pathling.httpCore5Version>5.4.3</pathling.httpCore5Version>

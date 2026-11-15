@@ -74,12 +74,12 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-    <pathling.sparkVersion>4.1.1</pathling.sparkVersion>
+    <pathling.sparkVersion>4.2.0</pathling.sparkVersion>
     <pathling.scalaVersion>2.13</pathling.scalaVersion>
-    <pathling.scalaFullVersion>2.13.17</pathling.scalaFullVersion>
-    <pathling.deltaVersion>4.1.0</pathling.deltaVersion>
+    <pathling.scalaFullVersion>2.13.18</pathling.scalaFullVersion>
+    <pathling.deltaVersion>4.4.1</pathling.deltaVersion>
     <pathling.roaringBitmapVersion>1.3.0</pathling.roaringBitmapVersion>
-    <pathling.hadoopVersion>3.4.2</pathling.hadoopVersion>
+    <pathling.hadoopVersion>3.5.0</pathling.hadoopVersion>
     <pathling.hadoopMajorVersion>3</pathling.hadoopMajorVersion>
     <pathling.hapiFhirVersion>8.10.0</pathling.hapiFhirVersion>
     <pathling.antlrVersion>4.13.1</pathling.antlrVersion>
