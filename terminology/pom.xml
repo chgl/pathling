@@ -80,10 +80,17 @@
            codec expected by Spark 4's Parquet 1.15.x. As a Spark package,
            library-runtime must never bundle its own Parquet; Spark supplies it
            on the runtime classpath. Exclude Delta Kernel's copy so the single
-           Spark-provided Parquet is used everywhere. -->
+           Spark-provided Parquet is used everywhere. Delta Storage also brings in a
+           Unity Catalog client, along with its Log4j SLF4J binding. The store is read
+           by path and never through Unity Catalog, so the client is excluded rather
+           than bundled. -->
       <exclusions>
         <exclusion>
           <groupId>org.apache.parquet</groupId>
+          <artifactId>*</artifactId>
+        </exclusion>
+        <exclusion>
+          <groupId>io.unitycatalog</groupId>
           <artifactId>*</artifactId>
         </exclusion>
       </exclusions>
